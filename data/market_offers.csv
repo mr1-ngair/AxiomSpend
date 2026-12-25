@@ -1,0 +1,13 @@
+offer_name,category,price,list_price,tech_capacity,reliability,flash_deal
+Azure Cloud Core,Cloud,1450,1800,32,0.91,Yes
+AWS Reserved Compute,Cloud,2100,2700,38,0.94,Yes
+Google Cloud Flex,Cloud,1250,1550,27,0.88,No
+IBM Hybrid Cloud,Cloud,1750,2200,35,0.92,No
+Cloud Backup Plus,Cloud,680,900,18,0.87,Yes
+CloudEdge CDN,Cloud,520,650,14,0.86,No
+Sentinel MDR,Cyber,1650,2100,30,0.96,Yes
+CrowdShield EDR,Cyber,1350,1700,26,0.93,Yes
+Identity Guard,Cyber,920,1150,21,0.90,No
+Zero Trust Gateway,Cyber,1100,1450,24,0.95,Yes
+Compliance Suite,Cyber,760,950,17,0.89,No
+Vulnerability Scanner,Cyber,590,750,16,0.87,Yes
